@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "coordlogger",
+  "version": "${version}",
+  "name": "CoordLogger",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.coordlogger.CoordLoggerClient"]
+  },
+  "mixins": ["coordlogger.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
