@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.coordlogger.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DeathPacketMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
